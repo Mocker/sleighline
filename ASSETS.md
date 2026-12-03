@@ -27,8 +27,14 @@ without permission. AI-generated artwork is allowed under the same rules.
 
 - **Meshy (free plan):** output is licensed **CC BY 4.0** — usable, including
   commercially, **with credit to Meshy**. Paid plans grant ownership instead.
-  → Free-plan Meshy models are allowed here *with* the credit line in the
-  ledger. Keep models few and small (hero sleigh only).
+  **Download trap (verified Dec 3, 2026, Meshy Help Center):** free plan gets
+  10 downloads/month of **untextured Meshy 6 Lite models only**. Textured
+  models (including a Lite model after texturing), Meshy 6 / 7 / T2.5 models,
+  textures on uploaded models, and 3D Agent models all require a paid plan.
+  → Free route: generate with **Meshy 6 Lite, texture OFF**, download the
+  untextured GLB, and do materials/paint ourselves (Blender / Three.js
+  materials + emissive trim added in code). The textured Meshy preview is
+  still useful as the paint reference. Keep models few and small.
 - **Tripo (free plan):** free-tier terms are ambiguous about commercial /
   redistribution rights (free models are public; commercial rights appear
   reserved to paid plans in Tripo's own help material).
