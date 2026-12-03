@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.DS_Store
+*.local
+.env
+
+# IMPORTANT (Kiroween rule): .kiro/ must NEVER be ignored or the
+# submission can be disqualified. It is deliberately not listed here.
