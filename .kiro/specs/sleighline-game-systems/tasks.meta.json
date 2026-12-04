@@ -1,0 +1,316 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Add game-systems constants and load-time guards to `src/config.ts`": [
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409333855
+      },
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409338093
+      },
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409463474
+      }
+    ],
+    "2.1 Extend `RunState`, `lastEvent`, `computeScore`, and add the event-priority helper": [
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409333912
+      },
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409468024
+      },
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409537124
+      }
+    ],
+    "3.1 Implement placement, markers, and reset": [
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409333990
+      },
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409546057
+      },
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409696906
+      }
+    ],
+    "3.2 Implement delivery window, Drop resolution, collection, and present fall": [
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409334029
+      },
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409788781
+      },
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409876571
+      }
+    ],
+    "4.1 Implement obstacle placement, collision, invulnerability, shake, and ice steering": [
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409334082
+      },
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409546695
+      },
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409785619
+      }
+    ],
+    "5.1 Implement ACTION routing and new RunState reads/writes": [
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409334140
+      },
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409547346
+      },
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409697011
+      }
+    ],
+    "6.1 Implement the WebAudio module": [
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409334191
+      },
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409547731
+      },
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409697155
+      }
+    ],
+    "7. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409334246
+      },
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409879218
+      },
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409925768
+      }
+    ],
+    "8.1 Wire update order, run reset, and game-over data": [
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409334293
+      },
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409928768
+      },
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796410022500
+      }
+    ],
+    "9.1 Add drop prompt, Drop_State, racing readouts, and invulnerability indicator": [
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409334389
+      },
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796410026598
+      },
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796410126605
+      }
+    ],
+    "9.2 Add game-over statistics, new-high-score indicator, and NICE_Line": [
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409334450
+      },
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796410129715
+      },
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796410602727
+      }
+    ],
+    "9.3 Add the Mute_Toggle": [
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409334494
+      },
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796410605391
+      },
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796411244406
+      }
+    ],
+    "10.1 Create modules, wire deps, mute, first interaction, and screen shake": [
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409334542
+      },
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796411248290
+      },
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796411342892
+      }
+    ],
+    "10.2 Confirm `.kiro/steering/structure.md` lists the new modules": [
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409334581
+      },
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796411248797
+      },
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796411343421
+      }
+    ],
+    "11. Final checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409334629
+      },
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796411346362
+      },
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796411386831
+      }
+    ],
+    "2. Extend run state and scoring in `src/state.ts`": [
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409537222
+      }
+    ],
+    "5. Update `src/sleigh.ts` for Drop routing, ice steering, and boost refill": [
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409697086
+      }
+    ],
+    "6. Implement `src/audio.ts`": [
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409697197
+      }
+    ],
+    "4. Implement `src/obstacles.ts`": [
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409785684
+      }
+    ],
+    "3. Implement `src/pickups.ts`": [
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796409876652
+      }
+    ],
+    "8. Wire new modules into `src/state.ts`": [
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796410022599
+      }
+    ],
+    "9. Extend `src/hud.ts`": [
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796411244526
+      }
+    ],
+    "10. Wire everything in `src/main.ts`": [
+      {
+        "executionId": "7a7b5672-f025-4d2a-98d2-0fc398814092",
+        "chatSessionId": "sess_9a9baa65-588e-4ff9-be5f-8aca4683555c",
+        "timestamp": 1796411343551
+      }
+    ]
+  }
+}

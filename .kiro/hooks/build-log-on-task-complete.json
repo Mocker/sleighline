@@ -1,0 +1,14 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Append spec task to BUILD_LOG",
+      "trigger": "Stop",
+      "description": "After a spec task completes, append one line to .kiro/BUILD_LOG.md",
+      "action": {
+        "type": "agent",
+        "prompt": "If a spec task was completed during this turn, append exactly one line to .kiro/BUILD_LOG.md (create the file with a '# Build Log' heading if missing) in the format: `- YYYY-MM-DD | <task id and name> | <one-sentence summary of what changed>`. Use today's date. Do not add a line if no spec task completed, and do not duplicate an existing entry for the same task."
+      }
+    }
+  ]
+}

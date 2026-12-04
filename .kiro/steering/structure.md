@@ -10,7 +10,7 @@ inclusion: always
 /
 ├── index.html            # entry page, HUD DOM lives here
 ├── public/
-│   └── assets/           # GLBs and textures (each listed in ASSETS.md)
+│   └── assets/           # GLBs, textures, and audio/ music MP3s (each listed in ASSETS.md)
 ├── src/
 │   ├── main.ts           # boot, renderer, game loop ownership
 │   ├── config.ts         # ALL tuning values, timing windows, scores
@@ -20,7 +20,8 @@ inclusion: always
 │   ├── pickups.ts        # bells, candy canes, chimney markers
 │   ├── obstacles.ts      # drones, ice patches, collision
 │   ├── hud.ts            # needle gauge, score, multiplier, timer
-│   ├── audio.ts          # tiny WebAudio bleeps/bells only, no audio files
+│   ├── audio.ts          # tiny WebAudio bleeps/bells (synthesized, no sfx files); owns the music lifetime
+│   ├── music.ts          # recorded menu/gameplay loops and game-over sting, driven by run phase
 │   └── state.ts          # run state machine: menu → racing → overheat? → done
 ├── .kiro/
 │   ├── steering/         # this file and its siblings

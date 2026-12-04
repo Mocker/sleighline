@@ -1,0 +1,26 @@
+{
+  "name": "kiro-shift",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest --run",
+    "check:assets": "node scripts/check-assets.mjs",
+    "check:source": "node scripts/check-source.mjs",
+    "check:subpath": "node scripts/check-subpath.mjs",
+    "verify": "tsc --noEmit && vitest --run && npm run check:source && npm run check:assets && vite build && npm run check:subpath"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "fast-check": "^4.11.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}

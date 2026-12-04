@@ -56,6 +56,14 @@ keyboard, mouse, and touch:
 - **Light enough for a phone browser.** Low-poly, small GLBs, no build-time
   asset monsters. 60 fps on a mid-range phone beats visual clutter.
 
+## Sound and music
+
+Sound effects are synthesized in code (WebAudio). Music is three generated
+MP3 tracks in `public/assets/audio/`: a menu loop, a gameplay loop, and a
+game-over sting. Music starts after the first key press or tap (browsers block
+autoplay), follows the run phase, pauses when the tab is hidden, and is
+silenced by the SOUND toggle. Volumes and fade time live in `src/config.ts`.
+
 ## Run it locally
 
 > The scaffold is generated in Kiro from the specs in `.kiro/specs/`.
